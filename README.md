@@ -85,5 +85,3 @@ Response: "It sounds like you're carrying a lot right now. That kind of restless
 - Video demo: [YouTube link here]
 - GitHub: [repo link here]
 
-## Ethical Note
-This chatbot is a course project and **not** a substitute for professional mental health support. It is designed to demonstrate NLP classification techniques only.
